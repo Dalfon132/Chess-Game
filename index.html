@@ -1,0 +1,54 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dicey Guess Game — Levels!</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="left">
+        <h1>🎲 Dicey — Guess the Number!</h1>
+        <p class="lead">Pick a difficulty level, guess the number, and I’ll tell you if it’s higher or lower.</p>
+
+        <div class="controls">
+          <div>
+            <label>Difficulty Level</label>
+            <select id="level" class="me">
+              <option value="50">Easy (1-50)</option>
+              <option value="100" selected>Intermediate (1-100)</option>
+              <option value="500">Mathematical genius!!! (1-500)</option>
+              <option value="1000">Just quit (1-1000)</option>
+              <option value="10000">Tryhard mode (1-10000)</option>
+              <option value="1000000">Asian (1-1000000)</option>
+              <option value="10000000000">How??? (1-10000000000)</option>
+              <option value="10000000000000000">Einstein (1-10000000000000000)</option>
+            </select>
+          </div>
+
+          <div>
+            <label>Your Guess</label>
+            <input id="guess" type="number" placeholder="Enter a number" />
+          </div>
+
+          <div class="row">
+            <button class="roll" id="guessBtn">GUESS 🎲</button>
+            <button id="newGame" class="surprise">New Game</button>
+          </div>
+
+          <div class="hint">Pick wisely and try to find the secret number!</div>
+        </div>
+      </div>
+
+      <div class="right">
+        <div class="message" id="msg">Game ready. Pick a level and make your first guess!</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
